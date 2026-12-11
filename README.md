@@ -9,6 +9,14 @@ This first pass is deliberately minimal: one ship, Newtonian flight, empty
 space. No hardpoints, no combat, no FTL, no MQTT yet — just proving out the
 core flight feel before anything else gets layered on.
 
+## Screenshots
+
+Captured 2026-12-11: Godot 4.7.1 .NET under Xvfb, Vulkan on llvmpipe, starting in the default `SoiFiringRange` debug scene.
+
+| Main view | Dev panels (ControlPanelsWindow / AdminPanelWindow) |
+|---|---|
+| ![Main view](docs/screenshots/sim-main-view.png) | ![Dev panels](docs/screenshots/sim-dev-panels.png) |
+
 ## Requirements
 
 - **Godot 4.x with .NET/C# support** (sometimes called the "Mono" build) —
